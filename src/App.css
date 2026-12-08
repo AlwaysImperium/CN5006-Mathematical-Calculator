@@ -1,0 +1,167 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.calculator-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.eyebrow {
+  color: #819cff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.page-header h1 {
+  color: #f5f6fa;
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 650;
+  margin: 0 0 12px;
+}
+
+.page-header p:not(.eyebrow) {
+  color: #9298a7;
+  font-size: 15px;
+}
+
+.calculator {
+  width: 100%;
+  max-width: 390px;
+  background: #1c1f27;
+  border: 1px solid #343947;
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+.calculator-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #aeb4c3;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.status {
+  color: #8ca5ff;
+  background: #293450;
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 10px;
+}
+
+.calculator-display {
+  background: #11141b;
+  border: 1px solid #303542;
+  border-radius: 14px;
+  padding: 17px 19px;
+  text-align: right;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.history {
+  min-height: 22px;
+  color: #929aaa;
+  font-size: 14px;
+}
+
+.result {
+  color: #ffffff;
+  font-size: clamp(30px, 6vw, 42px);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  min-height: 54px;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 11px;
+}
+
+.button-grid button {
+  height: 67px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: #f5f6fa;
+  font-size: 23px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.button-grid button:hover {
+  filter: brightness(1.2);
+}
+
+.button-grid button:active {
+  transform: scale(0.95);
+}
+
+.button-grid button:focus-visible {
+  outline: 2px solid #a3b5ff;
+  outline-offset: 3px;
+}
+
+.number {
+  background: #303540;
+}
+
+.operator {
+  background: #374563;
+  color: #b8c9ff !important;
+}
+
+.clear {
+  background: #52363e;
+  color: #ffb4b4 !important;
+}
+
+.equals {
+  background: #6386f5;
+  color: white;
+}
+
+.calculator-footer {
+  text-align: center;
+  margin: 24px 0 0;
+  color: #777f90;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.page-footer {
+  color: #777f90;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 35px;
+}
+
+@media (max-width: 480px) {
+  .calculator {
+    padding: 18px;
+  }
+
+  .button-grid button {
+    height: 60px;
+  }
+}
